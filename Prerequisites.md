@@ -16,7 +16,7 @@ curl -s https://get.nextflow.io | bash
 sudo cp nextflow /usr/local/bin
 ```
 
-## Linux / Mac OS
+## Linux
 
 1) Open a terminal and follow the [Singularity installation steps](https://sylabs.io/guides/3.6/user-guide/quick_start.html#quick-installation-steps)
 2) Install Nextflow
